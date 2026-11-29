@@ -142,7 +142,7 @@ export function CheckinClient() {
       <div className="space-y-1">
         <p className="text-xs font-bold uppercase tracking-wider text-brand">Pilah &amp; Kunjung</p>
         <h1 className="text-2xl font-black tracking-tight text-ink leading-tight">{unit.name}</h1>
-        <p className="text-sm text-muted font-medium">Kelurahan {unit.kelurahan}</p>
+        <p className="text-sm text-muted font-medium">{unit.kelurahan}</p>
       </div>
 
       <section className="mt-6" aria-labelledby="q">
