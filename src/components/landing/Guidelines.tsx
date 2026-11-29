@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ClipboardList, Eye, Landmark, UsersRound } from "lucide-react";
+import { ArrowRight, ClipboardList, Landmark, UsersRound } from "lucide-react";
 import { demo, GUIDE_KOORDINATOR, GUIDE_PENGURUS } from "./content";
 
 export function Guidelines() {
@@ -74,19 +74,6 @@ export function Guidelines() {
             >
               Buka Dasbor Koordinator <ArrowRight className="h-4 w-4" />
             </Link>
-          </div>
-        </div>
-
-        <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-5 rounded-fib5 border border-white/15 bg-white/8 p-6">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-fib4 bg-green-light/20">
-            <Eye className="h-6 w-6 text-green-light" />
-          </div>
-          <div>
-            <div className="font-bold text-white mb-1">Transparansi Penuh: Bukan AI, Bukan Black Box</div>
-            <div className="text-sm text-white/70 leading-relaxed">
-              Setiap keputusan prioritas dihasilkan dari rumus matematika sederhana yang bisa diperiksa, diaudit, dan diperdebatkan oleh siapa pun.
-              Tidak ada model machine learning, tidak ada prediksi probabilistik, hanya logika deterministik yang terbuka.
-            </div>
           </div>
         </div>
       </div>

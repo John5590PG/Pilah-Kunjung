@@ -1,12 +1,5 @@
-import { Ban, Building2, Calculator, Hash, ShieldCheck, UserX } from "lucide-react";
+import { Building2, ShieldCheck } from "lucide-react";
 import { WasteIcon } from "@/components/common/WasteIcon";
-
-const PRIVACY_POINTS = [
-  { icon: UserX, label: "Zero data pribadi warga" },
-  { icon: Calculator, label: "Rumus deterministik terbuka" },
-  { icon: Hash, label: "Token hash SHA-256" },
-  { icon: Ban, label: "Tanpa AI / machine learning" },
-];
 
 export function PrivacySection() {
   return (
@@ -50,14 +43,6 @@ export function PrivacySection() {
                   <WasteIcon name={name} className="h-3.5 w-3.5" />
                   {label}
                 </span>
-              ))}
-            </div>
-            <div className="mt-6 grid grid-cols-2 gap-3">
-              {PRIVACY_POINTS.map(({ icon: Icon, label }) => (
-                <div key={label} className="group/privacy flex items-center gap-2.5 rounded-fib4 bg-green-mist p-3 text-sm font-medium text-ink transition-colors duration-200 hover:bg-green-dark hover:text-white">
-                  <Icon className="h-4 w-4 shrink-0 text-green-brand transition-colors duration-200 group-hover/privacy:text-white" />
-                  <span>{label}</span>
-                </div>
               ))}
             </div>
           </div>

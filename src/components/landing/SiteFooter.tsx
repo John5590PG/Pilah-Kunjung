@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Beaker, ShieldCheck } from "lucide-react";
+import { Beaker } from "lucide-react";
 import { demo } from "./content";
 
 export function SiteFooter() {
@@ -16,10 +16,6 @@ export function SiteFooter() {
               Solusi tata kelola operasional bank sampah Kota Semarang berbasis komunitas.
               Ramah privasi warga, transparan, dan memprioritaskan kemudahan pengurus di lapangan.
             </p>
-            <div className="flex items-center gap-2 text-xs font-semibold text-green-light/80 pt-1">
-              <ShieldCheck className="h-4 w-4 text-green-light" />
-              <span>Zero Data Pribadi Warga · Rumus Terbuka</span>
-            </div>
           </div>
 
           <div className="space-y-3">
