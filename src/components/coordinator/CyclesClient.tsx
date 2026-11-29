@@ -104,7 +104,7 @@ export function CyclesClient() {
           className="border-line bg-white/80 hover:bg-green-dark hover:text-white hover:border-green-dark text-ink font-semibold gap-2 shadow-2xs rounded-fib3 transition-all duration-200"
         >
           <Calendar className="h-4 w-4 text-brand group-hover/button:text-white transition-colors" />
-          <span>Simulasi Tutup Buku &amp; Buka Siklus Baru</span>
+          <span>Tutup Buku &amp; Buka Siklus Baru</span>
         </Button>
       </div>
 
@@ -346,14 +346,11 @@ export function CyclesClient() {
 
                 <details className="pt-2 border-t border-line/60 text-xs text-muted">
                   <summary className="cursor-pointer font-bold text-ink rounded-fib2 px-1.5 -mx-1.5 transition-colors hover:bg-green-dark hover:text-white">
-                    Lihat URL Asli wa.me
+                    Lihat URL wa.me
                   </summary>
                   <code className="mt-2 block break-all rounded-md bg-paper p-2 font-mono text-[11px] text-ink border border-line">
                     {waLink}
                   </code>
-                  <p className="mt-1 text-[11px] text-muted">
-                    Nomor telepon pada prototipe adalah sintetis sehingga tidak mengirim pesan fisik ke WhatsApp pengguna sungguhan.
-                  </p>
                 </details>
               </CardContent>
             </Card>
@@ -364,9 +361,9 @@ export function CyclesClient() {
       <Dialog open={confirmRoll} onOpenChange={setConfirmRoll}>
         <DialogContent className="sm:max-w-md rounded-fib5 bg-paper border-line text-ink shadow-2xl">
           <DialogHeader>
-            <DialogTitle className="text-xl font-bold">Simulasi Tutup Buku &amp; Buka Siklus?</DialogTitle>
+            <DialogTitle className="text-xl font-bold">Tutup Buku &amp; Buka Siklus Baru?</DialogTitle>
             <DialogDescription className="text-muted text-sm pt-2">
-              Unit yang belum check-in pada siklus ini akan otomatis berubah status menjadi <b>Unconfirmed</b> (+1 siklus diam), dan periode kalender akan berganti ke bulan berikutnya. Fitur ini hanya untuk kebutuhan demo simulasi.
+              Unit yang belum check-in pada siklus ini akan otomatis berubah status menjadi <b>Unconfirmed</b> (+1 siklus diam), dan periode kalender akan berganti ke bulan berikutnya.
             </DialogDescription>
           </DialogHeader>
           <DialogFooter className="gap-3 pt-4">
@@ -381,7 +378,7 @@ export function CyclesClient() {
               disabled={busy}
               className="bg-green-mid text-white rounded-fib3 hover:bg-green-dark disabled:opacity-60"
             >
-              {busy ? "Memproses…" : "Simulasikan"}
+              {busy ? "Memproses…" : "Tutup Siklus"}
             </Button>
           </DialogFooter>
         </DialogContent>

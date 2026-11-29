@@ -66,7 +66,7 @@ export function AppNav() {
               Pilah &amp; Kunjung
             </span>
             <span className="text-[10px] font-medium text-muted tracking-wide">
-              Pilot Kec. Gunungpati (Simulasi)
+              Pilot Kec. Gunungpati
             </span>
           </div>
         </Link>
@@ -99,7 +99,7 @@ export function AppNav() {
         {/* Right side actions */}
         <div className="flex items-center gap-2">
           <span className="hidden lg:inline-block text-xs font-medium text-muted bg-green-mist px-2.5 py-1 rounded-full">
-            30 Unit Simulasi
+            30 Unit
           </span>
 
           {mode === "api" ? (
@@ -193,9 +193,9 @@ export function AppNav() {
       <Dialog open={confirm} onOpenChange={setConfirm}>
         <DialogContent className="sm:max-w-md rounded-fib5 bg-white border-green-line/70 text-ink shadow-2xl">
           <DialogHeader>
-            <DialogTitle className="text-xl font-bold text-green-dark">Reset data demo simulasi?</DialogTitle>
+            <DialogTitle className="text-xl font-bold text-green-dark">Reset data demo?</DialogTitle>
             <DialogDescription className="text-muted text-sm pt-2">
-              Seluruh check-in, catatan kunjungan, dan draf pesan yang disimpan di browser ini akan dikembalikan ke kondisi awal (30 unit sintetis Kecamatan Gunungpati).
+              Seluruh check-in, catatan kunjungan, dan draf pesan yang disimpan di browser ini akan dikembalikan ke kondisi awal (30 unit Kecamatan Gunungpati).
             </DialogDescription>
           </DialogHeader>
           <DialogFooter className="gap-3 pt-4">

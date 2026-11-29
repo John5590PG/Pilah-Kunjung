@@ -35,8 +35,8 @@ export const STEPS = [
     num: "03",
     title: "Dasbor Prioritas",
     href: "/dashboard",
-    desc: "30 unit bank sampah diurutkan otomatis berdasarkan rumus deterministik. Koordinator tahu unit mana yang paling butuh kunjungan pendampingan.",
-    tag: "Transparan 100%",
+    desc: "30 unit bank sampah diurutkan otomatis berdasarkan skor urgensi. Koordinator tahu unit mana yang paling butuh kunjungan pendampingan.",
+    tag: "Prioritas Jelas",
     icon: ScaleIcon,
     iconBg: "bg-green-dark text-white",
   },
@@ -54,8 +54,8 @@ export const STEPS = [
 export const STATS = [
   { value: "30", label: "Unit Bank Sampah", sub: "Pilot Gunungpati" },
   { value: "< 10 dtk", label: "Waktu Lapor", sub: "Per pengurus per bulan" },
-  { value: "0", label: "Data Pribadi Warga", sub: "Zero resident PII" },
-  { value: "100%", label: "Transparan", sub: "Rumus terbuka, bukan AI" },
+  { value: "0", label: "Aplikasi Tambahan", sub: "Cukup ketuk tautan dari WA" },
+  { value: "100%", label: "Loop Tertutup", sub: "Umpan balik tampil ke pengurus" },
 ];
 
 export const GUIDE_PENGURUS = [

@@ -7,7 +7,6 @@ import { CommunitySection } from "@/components/landing/CommunitySection";
 import { VerificationSection } from "@/components/landing/VerificationSection";
 import { PrivacySection } from "@/components/landing/PrivacySection";
 import { Guidelines } from "@/components/landing/Guidelines";
-import { AuditMatrix } from "@/components/landing/AuditMatrix";
 import { SiteFooter } from "@/components/landing/SiteFooter";
 
 /**
@@ -25,7 +24,6 @@ export default function Home() {
       <VerificationSection />
       <PrivacySection />
       <Guidelines />
-      <AuditMatrix />
       <SiteFooter />
       <ScrollTopButton />
     </div>

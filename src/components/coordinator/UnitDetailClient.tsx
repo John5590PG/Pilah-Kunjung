@@ -89,8 +89,7 @@ export function UnitDetailClient() {
         <div>
           <h1 className="text-3xl font-black tracking-tight text-ink">{unit.name}</h1>
           <p className="text-sm text-muted">
-            {unit.kelurahan} · Kontak pengurus: <span className="font-mono">{unit.contact}</span>{" "}
-            <span className="text-xs text-muted/70">(nomor sintetis)</span>
+            {unit.kelurahan} · Kontak pengurus: <span className="font-mono">{unit.contact}</span>
           </p>
         </div>
         <StatusBadge status={unit.status} large />

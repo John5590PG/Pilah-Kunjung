@@ -14,7 +14,7 @@ export function HowItWorks() {
             Alur Kerja 4 Langkah
           </h2>
           <p className="mt-3 text-base text-muted max-w-2xl mx-auto leading-relaxed">
-            Simulasi interaktif lengkap dari pengiriman pesan WhatsApp bulanan hingga pencatatan hasil verifikasi lapangan. Klik tiap langkah untuk mencoba langsung.
+            Alur kerja interaktif dari pengiriman pesan WhatsApp bulanan hingga pencatatan hasil verifikasi lapangan. Klik tiap langkah untuk mencoba langsung.
           </p>
         </div>
 

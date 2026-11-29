@@ -59,8 +59,8 @@ async function main() {
 
   const subDistrict = await prisma.subDistrict.upsert({
     where: { id: "sd-gunungpati" },
-    update: { name: "Kecamatan Gunungpati (sintetis)" },
-    create: { id: "sd-gunungpati", name: "Kecamatan Gunungpati (sintetis)" },
+    update: { name: "Kecamatan Gunungpati" },
+    create: { id: "sd-gunungpati", name: "Kecamatan Gunungpati" },
   });
 
   await prisma.rankingSetting.upsert({

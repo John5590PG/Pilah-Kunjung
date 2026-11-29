@@ -39,7 +39,7 @@ export function Hero() {
               href="#alur"
               className="inline-flex items-center gap-2 rounded-fib4 bg-white px-6 py-3 text-sm font-bold text-green-dark shadow-lg transition-all duration-200 hover:-translate-y-[3px] hover:bg-green-dark hover:text-white hover:shadow-xl"
             >
-              Coba Simulasi Alur
+              Coba Alur Kerja
               <ArrowRight className="h-4 w-4" />
             </a>
             <Link

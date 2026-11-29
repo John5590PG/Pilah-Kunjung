@@ -5,7 +5,7 @@ import { useAppData } from "@/lib/appdata/provider";
 import { apiFetch, apiPost } from "@/lib/api/client";
 import { DEFAULT_CONFIG } from "@/lib/ranking";
 import { Button } from "@/components/ui/button";
-import { Ban, Calculator, CheckCircle2, Clock3, Info, SlidersHorizontal } from "lucide-react";
+import { Calculator, Info, SlidersHorizontal } from "lucide-react";
 
 interface SettingRow {
   subDistrictId: string;
@@ -109,7 +109,7 @@ export function SettingsClient() {
   const saveDemo = (event: React.FormEvent) =>
     guard(event, () => {
       actions.setDemoConfig(pick(form));
-      setMessage("Bobot simulasi tersimpan di browser dan langsung dipakai dasbor.");
+      setMessage("Bobot tersimpan di browser dan langsung dipakai dasbor.");
     });
 
   const saveApi = (event: React.FormEvent) =>
@@ -122,7 +122,7 @@ export function SettingsClient() {
         });
         const fresh = await apiFetch<{ settings: SettingRow[] }>("/api/settings");
         setRows(fresh.settings);
-        setMessage(`Bobot ${result.setting.subDistrictName} tersimpan di database simulasi.`);
+        setMessage(`Bobot ${result.setting.subDistrictName} tersimpan.`);
         await actions.refresh();
       } catch (cause) {
         setMessage(cause instanceof Error ? cause.message : "Gagal menyimpan.");
@@ -161,8 +161,7 @@ export function SettingsClient() {
           </div>
           <h1 className="text-3xl font-extrabold tracking-tight text-ink">Bobot Prioritas Kunjungan</h1>
           <p className="mt-2 max-w-2xl text-sm text-muted">
-            Heuristik awal (docs/06), belum divalidasi lapangan. Angka di sini adalah dummy untuk simulasi,
-            bukan rekomendasi operasional.
+            Sesuaikan bobot skor prioritas kunjungan dan batas waktu siklus untuk setiap kecamatan.
           </p>
         </div>
         <span
@@ -195,7 +194,7 @@ export function SettingsClient() {
             <div>
               <h2 className="text-lg font-bold text-ink">Editor bobot</h2>
               <p className="text-xs text-muted">
-                {mode === "api" ? "Berlaku untuk kecamatan yang dipilih." : "Simulasi visual untuk sudut pandang DLH."}
+                {mode === "api" ? "Berlaku untuk kecamatan yang dipilih." : "Pratinjau pengaturan bobot pada dasbor."}
               </p>
             </div>
           </div>
@@ -266,7 +265,7 @@ export function SettingsClient() {
                 disabled={saving || (mode === "api" && !selected)}
                 className="h-12 w-full rounded-fib3 bg-green-mid px-5 text-sm font-bold text-white transition-all duration-200 hover:-translate-y-[2px] hover:bg-green-dark disabled:translate-y-0 disabled:opacity-60 sm:w-auto"
               >
-                {saving ? "Menyimpan…" : mode === "demo" ? "Simpan simulasi" : "Simpan bobot kecamatan"}
+                {saving ? "Menyimpan…" : "Simpan bobot"}
               </Button>
               <p role="status" className="mt-2 min-h-[1.25rem] text-sm text-muted">
                 {message ?? appError}
@@ -305,51 +304,6 @@ export function SettingsClient() {
                 </tbody>
               </table>
             </div>
-          </section>
-
-          <section className="rounded-fib5 border border-line bg-white p-5 shadow-2xs">
-            <div className="flex items-center gap-2">
-              <Info className="h-4 w-4 text-green-brand" />
-              <h2 className="text-sm font-bold text-ink">Catatan kebijakan</h2>
-            </div>
-            <ul className="mt-3 space-y-2.5 text-xs text-muted">
-              <li className="flex items-start gap-2">
-                <Ban className="mt-0.5 h-3.5 w-3.5 shrink-0 text-green-brand" />
-                Belum divalidasi lapangan, data yang dipakai sintetis.
-              </li>
-              <li className="flex items-start gap-2">
-                <Calculator className="mt-0.5 h-3.5 w-3.5 shrink-0 text-green-brand" />
-                Operating weight tetap 0 sesuai docs/06.
-              </li>
-              <li className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-green-brand" />
-                Perubahan tercatat di audit log saat mode database.
-              </li>
-            </ul>
-          </section>
-
-          <section className="rounded-fib5 border border-line bg-white p-5 shadow-2xs">
-            <div className="flex items-center gap-2">
-              <CheckCircle2 className="h-4 w-4 text-green-brand" />
-              <h2 className="text-sm font-bold text-ink">Status sistem</h2>
-            </div>
-            <ul className="mt-3 space-y-2 text-xs text-muted">
-              {[
-                "Skema, migrasi, dan seed PostgreSQL",
-                "Login, sesi, dan RBAC per kecamatan",
-                "Endpoint POST tervalidasi + rate limit",
-                "Rollover siklus dan ekspor CSV",
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-2">
-                  <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-green-brand" />
-                  {item}
-                </li>
-              ))}
-              <li className="flex items-start gap-2">
-                <Clock3 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700" />
-                Belum: cron rollover, validasi lapangan, pratinjau token produksi.
-              </li>
-            </ul>
           </section>
         </aside>
       </div>

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Beaker } from "lucide-react";
 import { demo } from "./content";
 
 export function SiteFooter() {
@@ -50,10 +49,6 @@ export function SiteFooter() {
               Foto ilustrasi (Wikimedia Commons): Ahmad Mukhlis (CC BY 4.0), SATELIT BM9 (CC BY-SA 4.0), dan USAID Indonesia (Public Domain).
             </div>
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 font-medium text-white/60">
-            <Beaker className="h-3.5 w-3.5" />
-            Semua data sintetis untuk simulasi kompetisi
-          </span>
         </div>
       </div>
     </footer>

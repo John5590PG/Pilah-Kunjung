@@ -78,7 +78,7 @@ export function DashboardClient() {
             Prioritas Kunjungan {periodLabelId(state.cycle)}
           </h1>
           <p className="text-sm text-muted">
-            Kecamatan Gunungpati · {state.units.length} unit bank sampah simulasi
+            Kecamatan Gunungpati · {state.units.length} unit bank sampah
           </p>
         </div>
         <Button
@@ -137,7 +137,7 @@ export function DashboardClient() {
       <section aria-label="Top visits" className="space-y-3">
         <div className="flex items-center justify-between">
           <h2 className="text-lg font-bold text-ink">Kunjungi Terlebih Dahulu (Top 5 Prioritas)</h2>
-          <span className="text-xs text-muted">Dihitung otomatis tanpa AI</span>
+          <span className="text-xs text-muted">Skor prioritas tertinggi</span>
         </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           {ranked.slice(0, 5).map((u) => (
@@ -184,7 +184,7 @@ export function DashboardClient() {
           <span className="font-mono font-bold bg-white/70 px-1.5 py-0.5 rounded border border-brand/20">
             Skor = {cfg.wSilent}×M + W + B
           </span>{" "}
-          Murni rumus deterministik, tanpa AI/ML. <b>M</b> = siklus diam berturut-turut, <b>W</b> = bobot status (Unconfirmed {cfg.wUnconfirmed}, Paused {cfg.wPaused}, Operating 0), <b>B</b> = bonus tanpa kontak (+2 belum pernah atau lebih dari 6 bln, +1 untuk 3 sampai 6 bln). Unit Closed dikecualikan dari antrean kunjungan.
+          <b>M</b> = siklus diam berturut-turut, <b>W</b> = bobot status (Unconfirmed {cfg.wUnconfirmed}, Paused {cfg.wPaused}, Operating 0), <b>B</b> = bonus tanpa kontak (+2 belum pernah atau lebih dari 6 bln, +1 untuk 3 sampai 6 bln). Unit Closed dikecualikan dari antrean kunjungan.
         </div>
       </div>
 

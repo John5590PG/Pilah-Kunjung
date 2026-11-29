@@ -2,7 +2,7 @@
   {
     "id": "u01",
     "name": "Unit Contoh 01",
-    "kelurahan": "Kelurahan A (simulasi)",
+    "kelurahan": "Kelurahan A",
     "status": "UNCONFIRMED",
     "silentCycles": 3,
     "monthsSinceContact": null,
@@ -14,7 +14,7 @@
   {
     "id": "u02",
     "name": "Unit Contoh 02",
-    "kelurahan": "Kelurahan B (simulasi)",
+    "kelurahan": "Kelurahan B",
     "status": "PAUSED",
     "silentCycles": 1,
     "monthsSinceContact": 4,
@@ -26,7 +26,7 @@
   {
     "id": "u03",
     "name": "Unit Contoh 03",
-    "kelurahan": "Kelurahan C (simulasi)",
+    "kelurahan": "Kelurahan C",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 1,
@@ -38,7 +38,7 @@
   {
     "id": "u04",
     "name": "Unit Contoh 04",
-    "kelurahan": "Kelurahan D (simulasi)",
+    "kelurahan": "Kelurahan D",
     "status": "UNCONFIRMED",
     "silentCycles": 2,
     "monthsSinceContact": 8,
@@ -50,7 +50,7 @@
   {
     "id": "u05",
     "name": "Unit Contoh 05",
-    "kelurahan": "Kelurahan E (simulasi)",
+    "kelurahan": "Kelurahan E",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 2,
@@ -62,7 +62,7 @@
   {
     "id": "u06",
     "name": "Unit Contoh 06",
-    "kelurahan": "Kelurahan A (simulasi)",
+    "kelurahan": "Kelurahan A",
     "status": "PAUSED",
     "silentCycles": 2,
     "monthsSinceContact": null,
@@ -74,7 +74,7 @@
   {
     "id": "u07",
     "name": "Unit Contoh 07",
-    "kelurahan": "Kelurahan B (simulasi)",
+    "kelurahan": "Kelurahan B",
     "status": "UNCONFIRMED",
     "silentCycles": 1,
     "monthsSinceContact": 5,
@@ -86,7 +86,7 @@
   {
     "id": "u08",
     "name": "Unit Contoh 08",
-    "kelurahan": "Kelurahan C (simulasi)",
+    "kelurahan": "Kelurahan C",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 0,
@@ -98,7 +98,7 @@
   {
     "id": "u09",
     "name": "Unit Contoh 09",
-    "kelurahan": "Kelurahan D (simulasi)",
+    "kelurahan": "Kelurahan D",
     "status": "CLOSED",
     "silentCycles": 4,
     "monthsSinceContact": 9,
@@ -110,7 +110,7 @@
   {
     "id": "u10",
     "name": "Unit Contoh 10",
-    "kelurahan": "Kelurahan E (simulasi)",
+    "kelurahan": "Kelurahan E",
     "status": "UNCONFIRMED",
     "silentCycles": 4,
     "monthsSinceContact": null,
@@ -122,7 +122,7 @@
   {
     "id": "u11",
     "name": "Unit Contoh 11",
-    "kelurahan": "Kelurahan A (simulasi)",
+    "kelurahan": "Kelurahan A",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 3,
@@ -134,7 +134,7 @@
   {
     "id": "u12",
     "name": "Unit Contoh 12",
-    "kelurahan": "Kelurahan B (simulasi)",
+    "kelurahan": "Kelurahan B",
     "status": "PAUSED",
     "silentCycles": 0,
     "monthsSinceContact": 1,
@@ -146,7 +146,7 @@
   {
     "id": "u13",
     "name": "Unit Contoh 13",
-    "kelurahan": "Kelurahan C (simulasi)",
+    "kelurahan": "Kelurahan C",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 7,
@@ -158,7 +158,7 @@
   {
     "id": "u14",
     "name": "Unit Contoh 14",
-    "kelurahan": "Kelurahan D (simulasi)",
+    "kelurahan": "Kelurahan D",
     "status": "UNCONFIRMED",
     "silentCycles": 2,
     "monthsSinceContact": 2,
@@ -170,7 +170,7 @@
   {
     "id": "u15",
     "name": "Unit Contoh 15",
-    "kelurahan": "Kelurahan E (simulasi)",
+    "kelurahan": "Kelurahan E",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 1,
@@ -182,7 +182,7 @@
   {
     "id": "u16",
     "name": "Unit Contoh 16",
-    "kelurahan": "Kelurahan A (simulasi)",
+    "kelurahan": "Kelurahan A",
     "status": "PAUSED",
     "silentCycles": 1,
     "monthsSinceContact": 6,
@@ -194,7 +194,7 @@
   {
     "id": "u17",
     "name": "Unit Contoh 17",
-    "kelurahan": "Kelurahan B (simulasi)",
+    "kelurahan": "Kelurahan B",
     "status": "UNCONFIRMED",
     "silentCycles": 1,
     "monthsSinceContact": 3,
@@ -206,7 +206,7 @@
   {
     "id": "u18",
     "name": "Unit Contoh 18",
-    "kelurahan": "Kelurahan C (simulasi)",
+    "kelurahan": "Kelurahan C",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 4,
@@ -218,7 +218,7 @@
   {
     "id": "u19",
     "name": "Unit Contoh 19",
-    "kelurahan": "Kelurahan D (simulasi)",
+    "kelurahan": "Kelurahan D",
     "status": "CLOSED",
     "silentCycles": 5,
     "monthsSinceContact": 12,
@@ -230,7 +230,7 @@
   {
     "id": "u20",
     "name": "Unit Contoh 20",
-    "kelurahan": "Kelurahan E (simulasi)",
+    "kelurahan": "Kelurahan E",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 0,
@@ -242,7 +242,7 @@
   {
     "id": "u21",
     "name": "Unit Contoh 21",
-    "kelurahan": "Kelurahan A (simulasi)",
+    "kelurahan": "Kelurahan A",
     "status": "UNCONFIRMED",
     "silentCycles": 3,
     "monthsSinceContact": 10,
@@ -254,7 +254,7 @@
   {
     "id": "u22",
     "name": "Unit Contoh 22",
-    "kelurahan": "Kelurahan B (simulasi)",
+    "kelurahan": "Kelurahan B",
     "status": "PAUSED",
     "silentCycles": 2,
     "monthsSinceContact": 3,
@@ -266,7 +266,7 @@
   {
     "id": "u23",
     "name": "Unit Contoh 23",
-    "kelurahan": "Kelurahan C (simulasi)",
+    "kelurahan": "Kelurahan C",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 5,
@@ -278,7 +278,7 @@
   {
     "id": "u24",
     "name": "Unit Contoh 24",
-    "kelurahan": "Kelurahan D (simulasi)",
+    "kelurahan": "Kelurahan D",
     "status": "UNCONFIRMED",
     "silentCycles": 1,
     "monthsSinceContact": null,
@@ -290,7 +290,7 @@
   {
     "id": "u25",
     "name": "Unit Contoh 25",
-    "kelurahan": "Kelurahan E (simulasi)",
+    "kelurahan": "Kelurahan E",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 2,
@@ -302,7 +302,7 @@
   {
     "id": "u26",
     "name": "Unit Contoh 26",
-    "kelurahan": "Kelurahan A (simulasi)",
+    "kelurahan": "Kelurahan A",
     "status": "CLOSED",
     "silentCycles": 3,
     "monthsSinceContact": 7,
@@ -314,7 +314,7 @@
   {
     "id": "u27",
     "name": "Unit Contoh 27",
-    "kelurahan": "Kelurahan B (simulasi)",
+    "kelurahan": "Kelurahan B",
     "status": "PAUSED",
     "silentCycles": 1,
     "monthsSinceContact": 2,
@@ -326,7 +326,7 @@
   {
     "id": "u28",
     "name": "Unit Contoh 28",
-    "kelurahan": "Kelurahan C (simulasi)",
+    "kelurahan": "Kelurahan C",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 1,
@@ -338,7 +338,7 @@
   {
     "id": "u29",
     "name": "Unit Contoh 29",
-    "kelurahan": "Kelurahan D (simulasi)",
+    "kelurahan": "Kelurahan D",
     "status": "UNCONFIRMED",
     "silentCycles": 2,
     "monthsSinceContact": 4,
@@ -350,7 +350,7 @@
   {
     "id": "u30",
     "name": "Unit Contoh 30",
-    "kelurahan": "Kelurahan E (simulasi)",
+    "kelurahan": "Kelurahan E",
     "status": "OPERATING",
     "silentCycles": 0,
     "monthsSinceContact": 6,

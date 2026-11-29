@@ -20,11 +20,10 @@ import { RotateCcw, CheckCircle2, Shield, AlertCircle } from "lucide-react";
 function Shell({ children }: { children: React.ReactNode }) {
   return (
     <main className="mx-auto min-h-dvh max-w-md bg-paper text-[18px] leading-relaxed shadow-lg border-x border-line/40">
-      <div className="bg-amber-100/90 border-b border-amber-200 px-4 py-2 text-xs text-amber-950 flex items-center justify-between">
+      <div className="bg-amber-100/90 border-b border-amber-200 px-4 py-1.5 text-xs text-amber-950 flex items-center justify-center gap-2">
         <span className="font-bold uppercase tracking-wider text-[10px] bg-amber-900 text-amber-50 px-2 py-0.5 rounded">
-          Data Sintetis
+          SIMULATED DATA
         </span>
-        <span className="text-muted">Prototipe Simulasi Lomba</span>
       </div>
       <div className="px-5 pb-12 pt-6">{children}</div>
     </main>

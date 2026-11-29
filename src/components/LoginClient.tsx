@@ -38,7 +38,7 @@ export function LoginClient() {
         {mode === "api" ? (
           <>
             <p className="mt-2 text-sm text-muted">
-              Masuk dengan akun koordinator, advisor, atau admin. Data yang ditampilkan tetap sintetis.
+              Masuk dengan akun koordinator, advisor, atau admin.
             </p>
             <form onSubmit={submit} className="mt-5 space-y-3">
               <label className="block text-xs font-bold text-ink">
