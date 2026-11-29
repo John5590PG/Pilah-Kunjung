@@ -61,7 +61,7 @@ export const STATS = [
 export const GUIDE_PENGURUS = [
   "Tunggu pesan WhatsApp dari koordinator setiap awal bulan",
   "Ketuk tautan dalam pesan, langsung terbuka di browser ponsel",
-  "Pilih satu status: Beroperasi, Dijeda, atau Tutup Permanen",
+  "Pilih satu status: Beroperasi, Dijeda, atau Tutup",
   "Selesai! Tidak ada login, tidak ada aplikasi yang perlu diinstall",
 ];
 
@@ -78,5 +78,5 @@ export const AUDIT_MATRIX = [
   { spec: "Mesin Kalkulasi Prioritas Kunjungan", detail: "Algoritma deterministik 2×M + W + B diuji dengan unit test", status: "Library + Tests", tier: "tested" },
   { spec: "Keamanan Token & Idempotensi", detail: "Hash SHA-256 (128-bit entropy), rate limiter, GET aman anti-crawler WA", status: "Library + Tests", tier: "tested" },
   { spec: "Basis Data & Rollover Siklus", detail: "PostgreSQL, Prisma, sesi RBAC, rollover dipicu admin (cron belum)", status: "Works (DB)", tier: "live" },
-  { spec: "Integrasi WhatsApp Business API", detail: "Pengiriman pesan otomatis terintegrasi langsung ke nomor pengurus", status: "Planned (Fase 2 dan 3)", tier: "planned" },
+  { spec: "Integrasi WhatsApp Business API", detail: "Tetap memakai tautan wa.me per unit; siaran massal API berbayar di luar lingkup", status: "Out of Scope (wa.me)", tier: "planned" },
 ];
