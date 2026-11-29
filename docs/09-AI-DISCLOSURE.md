@@ -1,8 +1,10 @@
-# 09 — Pengungkapan Bantuan AI (isi dan perbarui jujur)
-| Tool | Peran | Bagian |
-|------|-------|--------|
-| Claude | Riset literatur awal, struktur proposal, usulan ERD/arsitektur/rundown, suntingan bahasa | docs/, proposal |
-| Gemini | (isi sesuai kenyataan) | |
-| (tool coding bila dipakai) | | |
-Produk tidak memakai AI saat berjalan. Tim meninjau, mengetes, dan bertanggung jawab atas semua keluaran.
-| Claude (Claude Code) | Menulis kode awal prototipe: UI 4 layar, pustaka ranking/token/wa.me, tes, data seed sintetis, README | src/, tests/, seed/, scripts/ — **tim wajib meninjau & menguji sebelum klaim di proposal 7.3 (ditinjau oleh: ____ , tanggal: ____)** |
+# 09 — Pengungkapan Bantuan AI (diperbarui secara transparan)
+Produk Pilah & Kunjung tidak menjalankan AI/ML saat beroperasi (runtime); sistem pemeringkatan kunjungan murni menggunakan rumus deterministik transparan. Seluruh keluaran alat bantu di bawah ini telah ditinjau, diuji, dan dipertanggungjawabkan oleh anggota tim terdaftar RumaSynapse Corp.
+
+| Tool | Peran | Bagian | Status Tinjauan Tim |
+|---|---|---|---|
+| Anthropic Claude | Riset literatur awal, verifikasi silang sumber publik, struktur proposal, usulan ERD/arsitektur/rundown, suntingan awal bahasa | `docs/`, abstrak, draf awal proposal | Ditinjau & diverifikasi oleh Janerson & Tim |
+| Google Gemini & Antigravity | Audit kode menyeluruh lintas branch, perbaikan sinkronisasi UI/mode API publik & penyiapan RLS Supabase, pembaruan dokumen teknis, serta penyusunan/verifikasi PDF Proposal Semifinal dwibahasa (EN/ID) | `src/components/`, `src/lib/{appdata,services}`, `prisma/`, `docs/`, Proposal Semifinal EN & ID | Ditinjau & diverifikasi oleh Tim |
+| Claude (Claude Code) | Menulis kode awal prototipe: UI 4 layar awal, pustaka `ranking`/`token`/`wa.me`, tes Vitest awal, data seed sintetis, README | `src/`, `tests/`, `seed/`, `scripts/` | Ditinjau & diuji (`npm test`) oleh Tim |
+| OpenCode (Hy4 Flash Free) | Menyempurnakan lapisan visual/interaksi: smooth scroll, tombol kembali ke atas, header kaca, skala radius Fibonacci, status badge modern, hover kontras, integrasi ikon SVG `public/icons/waste-bank` dan foto `public/images`, logo & favicon SVG | `src/app/globals.css`, `layout.tsx`, `page.tsx`, `src/components/*`, `public/{logo,favicon}.svg` | Kosmetik UI; diverifikasi render & diperbaiki bug label oleh Tim |
+| OpenCode (DeepSeek V4.1 Flash Free) | Mengimplementasikan backend PostgreSQL + Prisma (schema 10 tabel, migrasi, seed, auth `scrypt` + sesi HMAC, RBAC, service, Route Handler Zod + rate limit, CSV) dan menyambungkan UI ke API dengan fallback mode demo serta workspace `/settings` | `prisma/`, `src/lib/{db,auth,api,services,appdata}`, `src/app/api/**`, `src/components/{LoginClient,SettingsClient}.tsx`, `src/proxy.ts`, `docker-compose.yml`, `.env.example`, `tests/backend.test.ts` | Migrasi, seed, typecheck, build, dan seluruh tes Vitest lulus; ditinjau oleh Tim |
