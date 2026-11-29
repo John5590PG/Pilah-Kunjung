@@ -351,7 +351,7 @@ flowchart TB
 
 | Aset | Lokasi | Pemakaian |
 |---|---|---|
-| 3 foto (`komunitas-pemilahan-pkk`, `verifikasi-petugas-lapangan`, `unit-fisik-bank-sampah`) | `public/images/` | Hero, dua featured section, dan halaman detail unit. Hanya ditambah hover zoom `1.03`; tidak ada foto baru. |
+| 3 foto berlisensi terbuka (`komunitas-pemilahan-pkk` CC BY 4.0 oleh Ahmad Mukhlis; `unit-fisik-bank-sampah` CC BY-SA 4.0 oleh SATELIT BM9; `verifikasi-petugas-lapangan` Public Domain oleh USAID Indonesia) | `public/images/` | Hero, dua featured section, dan halaman detail unit (berasal dari Wikimedia Commons dengan atribusi lengkap di footer dan `README.md`). |
 | 6 ikon waste-bank (`organic-leaf`, `community-trust`, `scale-weighing`, `recycle-loop`, `bottle-plastic`, `paper-box`) | `public/icons/waste-bank/` | Lewat `WasteIcon` (CSS mask): eyebrow hero, badge komunitas, kartu alur prioritas/loop, judul rumus, chip material, logo footer. |
 | `logo.svg`, `favicon.svg` | `public/` | Mark turunan `recycle-loop.svg`; dipakai di header/footer dan sebagai favicon. Radius 13 px, palet existing. |
 | Ikon antarmuka (Lucide + 6 SVG waste-bank) | `lucide-react`, `WasteIcon` | **Tidak ada emoji bawaan sistem** di teks UI. Ikon mengikuti `currentColor` sehingga inversi kontras saat hover tetap berlaku. Tidak ada aset pihak ketiga yang ditambahkan. |
@@ -362,7 +362,7 @@ flowchart TB
 - Tidak ada perubahan skema → `docs/02-ERD.md` tidak perlu diubah.
 - Saat berjalan tanpa `DATABASE_URL` (mode demo statis), state prototipe disimpan di `localStorage` lewat `lib/demo/store`; saat `DATABASE_URL` aktif, state dikelola penuh oleh server PostgreSQL melalui `AppDataProvider` dan Route Handlers.
 - Perubahan status tetap hanya lewat POST; render GET tidak memutasi data.
-- Chip material pada foto infrastruktur hanya label umum yang selaras dengan tulisan yang memang terlihat di foto (`BOTOL PLASTIK`, `KERTAS`, `DAUN`), bukan angka lapangan.
+- Chip material pada bagian Privasi (`Botol plastik`, `Kertas & kardus`, `Sampah organik`) merupakan label kategori pilahan bank sampah secara umum yang selaras dengan domain operasional, bukan angka lapangan.
 - Teks UI memakai tanda baca alami (titik, koma, titik dua). Em dash dan double dash tidak dipakai di teks yang dirender; yang tersisa hanya di komentar kode.
 - Mark logo adalah desain prototipe, **bukan logo resmi DLH**; harus diganti bila tim memiliki aset resmi.
 
@@ -517,7 +517,7 @@ Produk Pilah & Kunjung tidak menjalankan AI/ML saat beroperasi (runtime); sistem
 | Tool | Peran | Bagian | Status Tinjauan Tim |
 |---|---|---|---|
 | Anthropic Claude | Riset literatur awal, verifikasi silang sumber publik, struktur proposal, usulan ERD/arsitektur/rundown, suntingan awal bahasa | `docs/`, abstrak, draf awal proposal | Ditinjau & diverifikasi oleh Janerson & Tim |
-| Google Gemini & Antigravity | Audit kode menyeluruh lintas branch, perbaikan sinkronisasi UI/mode API publik & penyiapan RLS Supabase, pembaruan dokumen teknis, serta penyusunan/verifikasi PDF Proposal Semifinal dwibahasa (EN/ID) | `src/components/`, `src/lib/{appdata,services}`, `prisma/`, `docs/`, Proposal Semifinal EN & ID | Ditinjau & diverifikasi oleh Tim |
+| Google Gemini & Antigravity | Audit kode menyeluruh lintas branch, resolusi konflik PR, perbaikan sinkronisasi UI/mode API publik & penyiapan RLS Supabase, kurasi foto berlisensi terbuka + atribusi di `README.md`/footer, pembaruan dokumen teknis, serta penyusunan/verifikasi PDF Proposal Semifinal dwibahasa (EN/ID) | `src/components/`, `src/lib/{appdata,services}`, `prisma/`, `public/images/`, `docs/`, `README.md`, Proposal Semifinal EN & ID | Ditinjau & diverifikasi oleh Tim |
 | Claude (Claude Code) | Menulis kode awal prototipe: UI 4 layar awal, pustaka `ranking`/`token`/`wa.me`, tes Vitest awal, data seed sintetis, README | `src/`, `tests/`, `seed/`, `scripts/` | Ditinjau & diuji (`npm test`) oleh Tim |
 | OpenCode (Hy4 Flash Free) | Menyempurnakan lapisan visual/interaksi: smooth scroll, tombol kembali ke atas, header kaca, skala radius Fibonacci, status badge modern, hover kontras, integrasi ikon SVG `public/icons/waste-bank` dan foto `public/images`, logo & favicon SVG | `src/app/globals.css`, `layout.tsx`, `page.tsx`, `src/components/*`, `public/{logo,favicon}.svg` | Kosmetik UI; diverifikasi render & diperbaiki bug label oleh Tim |
 | OpenCode (DeepSeek V4.1 Flash Free) | Mengimplementasikan backend PostgreSQL + Prisma (schema 10 tabel, migrasi, seed, auth `scrypt` + sesi HMAC, RBAC, service, Route Handler Zod + rate limit, CSV) dan menyambungkan UI ke API dengan fallback mode demo serta workspace `/settings` | `prisma/`, `src/lib/{db,auth,api,services,appdata}`, `src/app/api/**`, `src/components/{LoginClient,SettingsClient}.tsx`, `src/proxy.ts`, `docker-compose.yml`, `.env.example`, `tests/backend.test.ts` | Migrasi, seed, typecheck, build, dan seluruh tes Vitest lulus; ditinjau oleh Tim |

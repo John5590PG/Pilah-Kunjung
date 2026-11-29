@@ -16,7 +16,7 @@ export function CommunitySection() {
             />
             <div className="absolute bottom-4 left-4 flex items-center gap-1.5 rounded-lg bg-green-dark/80 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-sm">
               <MapPin className="h-3.5 w-3.5" />
-              Kota Semarang, Jawa Tengah
+              Ilustrasi Komunitas (CC BY 4.0)
             </div>
           </div>
 

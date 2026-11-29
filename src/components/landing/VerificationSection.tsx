@@ -45,8 +45,8 @@ export function VerificationSection() {
           <div className="group relative overflow-hidden rounded-fib5 shadow-xl order-1 lg:order-2">
             <img
               src="/images/verifikasi-petugas-lapangan.jpg"
-              alt="Petugas lapangan mencatat dan menimbang di bank sampah"
-              className="h-72 w-full object-cover transition-transform duration-300 group-hover:scale-[1.03] sm:h-96"
+              alt="Pengurus bank sampah menunjukkan botol plastik terpilah di titik pengumpulan"
+              className="h-72 w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03] sm:h-96"
             />
             <div className="absolute top-4 right-4 flex items-center gap-1.5 rounded-lg bg-white/90 px-3 py-1.5 text-xs font-bold text-green-dark shadow-sm backdrop-blur-sm">
               <Calculator className="h-3.5 w-3.5" /> Tanpa AI / ML

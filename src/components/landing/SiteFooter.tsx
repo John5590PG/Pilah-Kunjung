@@ -48,7 +48,12 @@ export function SiteFooter() {
         </div>
 
         <div className="pt-8 flex flex-wrap items-center justify-between gap-4 text-xs text-white/40">
-          <span>© 2026 RumaSynapse Corp. Hak cipta dilindungi.</span>
+          <div className="space-y-1">
+            <div>© 2026 RumaSynapse Corp. Hak cipta dilindungi.</div>
+            <div className="text-[11px] text-white/45">
+              Foto ilustrasi (Wikimedia Commons): Ahmad Mukhlis (CC BY 4.0), SATELIT BM9 (CC BY-SA 4.0), dan USAID Indonesia (Public Domain).
+            </div>
+          </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 font-medium text-white/60">
             <Beaker className="h-3.5 w-3.5" />
             Semua data sintetis untuk simulasi kompetisi

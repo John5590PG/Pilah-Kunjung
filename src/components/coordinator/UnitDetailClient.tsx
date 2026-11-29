@@ -165,8 +165,8 @@ export function UnitDetailClient() {
               <div className="relative aspect-[16/7] overflow-hidden rounded-fib3 border border-line bg-zinc-100 shadow-2xs group">
                 <img
                   src="/images/unit-fisik-bank-sampah.jpg"
-                  alt={`Fasilitas fisik bank sampah ${unit.name}`}
-                  className="h-full w-full object-cover group-hover:scale-102 transition-transform duration-300"
+                  alt={`Ilustrasi fasilitas fisik bank sampah untuk ${unit.name} (CC BY-SA 4.0)`}
+                  className="h-full w-full object-cover object-[50%_38%] group-hover:scale-102 transition-transform duration-300"
                 />
                 <div className="absolute bottom-2 left-2 bg-spruce/85 backdrop-blur-xs text-white text-[10px] font-mono px-2 py-0.5 rounded-sm tracking-wider uppercase">
                   Titik Kumpul: {unit.kelurahan}
